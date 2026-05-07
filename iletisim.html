@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>İletişim — GlowUp</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/auth.js"></script>
+</head>
+<body style="background: var(--deep); color: var(--cream);">
+  <nav class="navbar" style="border-bottom: 1px solid rgba(255,255,255,0.1);">
+    <div class="logo" style="color: var(--cream);">Glow<span style="color: var(--rose);">Up</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html" style="color: var(--cream);">Anasayfa</a></li>
+      <li><a href="about.html" style="color: var(--cream);">Hakkımızda</a></li>
+      <li><a href="dashboard.html" style="color: var(--cream);">Ürünlerim</a></li>
+      <li><a href="iletisim.html" style="color: var(--rose);">İletişim 📸</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="login.html" id="loginBtn" class="nav-cta">Giriş</a>
+      <span id="userName" class="user-name" style="color: var(--cream);"></span>
+      <button onclick="logout()" id="logoutBtn" class="logout-btn" style="color: var(--cream); border: 1px solid rgba(255,255,255,0.2); background: transparent; border-radius: 50px;">Çıkış</button>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" style="color: var(--cream);">☰</button>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" onclick="toggleMobileMenu()">Anasayfa</a>
+    <a href="about.html" onclick="toggleMobileMenu()">Hakkımızda</a>
+    <a href="dashboard.html" onclick="toggleMobileMenu()">Ürünlerim</a>
+    <a href="iletisim.html" onclick="toggleMobileMenu()">İletişim 📸</a>
+  </div>
+
+  <section id="contact" class="contact-page-section">
+    <div class="contact-layout">
+      <div class="contact-text">
+        <p class="hero-eyebrow">✦ Bize Ulaşın</p>
+        <h2 class="contact-title">Soru mu var?<br>Yazalım.</h2>
+        <p class="contact-subtext">Bir ürün önerisi, özel rutin desteği ya da sadece makyaj hakkında konuşmak istersen buradayız.</p>
+        
+        <div class="contact-social-wrapper">
+          <p class="social-label">Sosyal Medya</p>
+          <div class="contact-socials">
+            <a href="https://www.instagram.com/neysebenayse" target="_blank" class="social-pill instagram-pill">
+              📸 Instagram
+            </a>
+            <a href="https://www.tiktok.com/@neysebenayse" target="_blank" class="social-pill tiktok-pill">
+              🎵 TikTok
+            </a>
+            <a href="https://youtube.com/@ayseozlm?si=zh56PVPeAwNrHlUX" target="_blank" class="social-pill youtube-pill">
+              🎬 YouTube
+            </a>
+          </div>
+        </div>
+        
+        <div class="contact-email-wrapper">
+          <p class="social-label">E-Posta</p>
+          <a href="mailto:hello@glowup.com" class="email-link">hello@glowup.com</a>
+        </div>
+      </div>
+      
+      <div class="contact-form-box">
+        <h3 class="form-title">Bize Mesaj Gönder</h3>
+        <div class="form-group">
+          <label>Adın Soyadın</label>
+          <input type="text" placeholder="Adın Soyadın">
+        </div>
+        <div class="form-group">
+          <label>E-posta Adresin</label>
+          <input type="email" placeholder="ornek@email.com">
+        </div>
+        <div class="form-group">
+          <label>Konu</label>
+          <select>
+            <option>Ürün Önerisi</option>
+            <option>Özel Rutin</option>
+            <option>İşbirliği</option>
+            <option>Diğer</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Mesajın</label>
+          <textarea placeholder="Mesajını buraya yaz..."></textarea>
+        </div>
+        <button class="contact-submit" onclick="alert('Mesajın başarıyla gönderildi! En kısa sürede döneceğiz 💌')">Gönder →</button>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background: transparent; border-top: 1px solid rgba(255,255,255,0.05);">
+    Tüm hakları saklıdır © 2025 <span>GlowUp</span> — Kişisel makyaj asistanın
+  </footer>
+</body>
+</html>

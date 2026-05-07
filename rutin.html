@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Rutin Oluşturucu — GlowUp</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/main.js"></script>
+<script defer src="js/auth.js"></script>
+</head>
+<body style="background: var(--soft); min-height: 100vh; display: flex; flex-direction: column;">
+  <nav class="navbar" style="background: rgba(255,255,255,0.8); border-bottom: 1px solid rgba(0,0,0,0.05);">
+    <div class="logo">Glow<span>Up</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Anasayfa</a></li>
+      <li><a href="about.html">Hakkımızda</a></li>
+      <li><a href="dashboard.html">Ürünlerim</a></li>
+      <li><a href="iletisim.html">İletişim 📸</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="login.html" id="loginBtn" class="nav-cta">Giriş</a>
+      <span id="userName" class="user-name"></span>
+      <button onclick="logout()" id="logoutBtn" class="logout-btn">Çıkış</button>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" onclick="toggleMobileMenu()">Anasayfa</a>
+    <a href="about.html" onclick="toggleMobileMenu()">Hakkımızda</a>
+    <a href="dashboard.html" onclick="toggleMobileMenu()">Ürünlerim</a>
+    <a href="iletisim.html" onclick="toggleMobileMenu()">İletişim 📸</a>
+  </div>
+
+  <section id="advisor" style="flex: 1;">
+    <div class="advisor-layout">
+      <div class="advisor-intro">
+        <p class="section-eyebrow">✦ Kişisel Rutin</p>
+        <h2>Elindeki ürünlerle <em style="font-family:'Cormorant Garamond',serif; font-style:italic; color:var(--rose)">mükemmel</em> look.</h2>
+        <p>Hangi ürünlerin elinde olduğunu ve hangi looku istediğini söyle. GlowUp sana özel adım adım rutin oluştursun.</p>
+        <div class="steps">
+          <div class="step"><div class="step-num">1</div><span>Elindeki ürünleri listele</span></div>
+          <div class="step"><div class="step-num">2</div><span>İstediğin looku seç</span></div>
+          <div class="step"><div class="step-num">3</div><span>Kişisel rutinini al!</span></div>
+        </div>
+      </div>
+
+      <div class="advisor-form-box">
+        <h3>Rutin Oluşturucu ✨</h3>
+
+        <div class="form-group">
+          <label>Hangi Look?</label>
+          <div class="look-selector">
+            <button class="look-pill active" onclick="selectLook(this,'Soft Glam')">Soft Glam</button>
+            <button class="look-pill" onclick="selectLook(this,'Bronzed Look')">Bronzed</button>
+            <button class="look-pill" onclick="selectLook(this,'Smoky Eye')">Smoky Eye</button>
+            <button class="look-pill" onclick="selectLook(this,'No Makeup')">No Makeup</button>
+            <button class="look-pill" onclick="selectLook(this,'Dolly Pink')">Dolly Pink</button>
+            <button class="look-pill" onclick="selectLook(this,'Glass Skin')">Glass Skin</button>
+            <button class="look-pill" onclick="selectLook(this,'90s Grunge')">90s Grunge</button>
+            <button class="look-pill" onclick="selectLook(this,'Clean Girl')">Clean Girl</button>
+            <button class="look-pill" onclick="selectLook(this,'Siren Eyes')">Siren Eyes</button>
+            <button class="look-pill" onclick="selectLook(this,'Vampy Chic')">Vampy Chic</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Cilt Tipiniz</label>
+          <select id="skin-type" style="color:var(--deep); background:var(--cream);">
+            <option>Karma</option>
+            <option>Yağlı</option>
+            <option>Kuru</option>
+            <option>Normal</option>
+            <option>Hassas</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Elindeki Ürünler (virgülle ayır)</label>
+          <textarea id="products-input" placeholder="Örn: foundation, mauve ruj, bronzer, highlighter, siyah göz kalemi..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Özel İstek (isteğe bağlı)</label>
+          <input type="text" id="special-req" placeholder="Örn: uzun süre kalıcı olsun, hafif görünsün...">
+        </div>
+
+        <button class="submit-btn" onclick="generateRoutine()">✨ Rutinimi Oluştur</button>
+
+        <div id="result-box">
+          <h4 id="result-title">💄 Soft Glam Rutinin</h4>
+          <div id="result-steps"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="margin-top: auto;">
+    Tüm hakları saklıdır © 2025 <span>GlowUp</span> — Kişisel makyaj asistanın
+  </footer>
+</body>
+</html>

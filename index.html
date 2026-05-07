@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>GlowUp — Makyaj Rutini Asistanın</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+    <script defer src="js/auth.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+  <div class="logo">Glow<span>Up</span></div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Anasayfa</a></li>
+    <li><a href="about.html">Hakkımızda</a></li>
+    <li><a href="dashboard.html">Ürünlerim</a></li>
+    <li><a href="iletisim.html">İletişim 📸</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <a href="login.html" id="loginBtn" class="nav-cta">Giriş</a>
+    <span id="userName" class="user-name"></span>
+    <button onclick="logout()" id="logoutBtn" class="logout-btn">Çıkış</button>
+    <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html" onclick="toggleMobileMenu()">Anasayfa</a>
+  <a href="about.html" onclick="toggleMobileMenu()">Hakkımızda</a>
+  <a href="dashboard.html" onclick="toggleMobileMenu()">Ürünlerim</a>
+  <a href="iletisim.html" onclick="toggleMobileMenu()">İletişim 📸</a>
+</div>
+
+    
+
+<!-- HERO -->
+    <section id="hero">
+    <div class="hero-text">
+        <p class="hero-eyebrow">✦ Kişisel Makyaj Asistanın</p>
+        <h1 class="hero-title">Ürünlerinle<br>mükemmel <em>lookunu</em><br>oluştur.</h1>
+        <p class="hero-sub">Elindeki ürünleri gir, istediğin looku seç — GlowUp sana adım adım kişiselleştirilmiş makyaj rutini oluştursun.</p>
+        <div class="hero-btns">
+        <a href="rutin.html" class="btn-primary">Rutinimi Oluştur →</a>
+        <a href="#looks" class="btn-outline">Lookları Keşfet</a>
+        </div>
+    </div>
+    <div class="hero-visual">
+        <div class="look-cards">
+        <div class="mini-look-card" onclick="location.href='look-detail.html?look=soft-glam'" style="cursor: pointer;">
+            <div class="look-dot" style="background: linear-gradient(135deg,#e8b4a0,#c9736a)"></div>
+            <div class="look-info"><strong>Soft Glam</strong><span>Günlük zarif parlaklık</span></div>
+        </div>
+        <div class="mini-look-card" onclick="location.href='look-detail.html?look=bronzed-look'" style="cursor: pointer;">
+            <div class="look-dot" style="background: linear-gradient(135deg,#c8a97e,#9b6b7a)"></div>
+            <div class="look-info"><strong>Bronzed Look</strong><span>Sıcak, güneşli tonlar</span></div>
+        </div>
+        <div class="mini-look-card" onclick="location.href='look-detail.html?look=smoky-eye'" style="cursor: pointer;">
+            <div class="look-dot" style="background: linear-gradient(135deg,#3d2a2e,#9b6b7a)"></div>
+            <div class="look-info"><strong>Smoky Eye</strong><span>Dramatik gece makyajı</span></div>
+        </div>
+        <div class="mini-look-card" onclick="location.href='look-detail.html?look=no-makeup'" style="cursor: pointer;">
+            <div class="look-dot" style="background: linear-gradient(135deg,#f2e8e4,#e8b4a0)"></div>
+            <div class="look-info"><strong>No Makeup</strong><span>Doğal, hafif görünüm</span></div>
+        </div>
+        <div class="mini-look-card" onclick="location.href='look-detail.html?look=dolly-pink'" style="cursor: pointer;">
+            <div class="look-dot" style="background: linear-gradient(135deg,#d4a0b0,#e8b4c8)"></div>
+            <div class="look-info"><strong>Dolly Pink</strong><span>Y2K pembe estetiği</span></div>
+        </div>
+        <div class="mini-look-card" onclick="location.href='look-detail.html?look=glass-skin'" style="cursor: pointer;">
+            <div class="look-dot" style="background: linear-gradient(135deg,#ffffff,#f0f8ff); border: 1px solid #eee;"></div>
+            <div class="look-info"><strong>Glass Skin</strong><span>Aşırı parlak cilt</span></div>
+        </div>
+        <div class="mini-look-card" onclick="location.href='look-detail.html?look=90s-grunge'" style="cursor: pointer;">
+            <div class="look-dot" style="background: linear-gradient(135deg,#2b2b2b,#4f3d40)"></div>
+            <div class="look-info"><strong>90s Grunge</strong><span>Mat retro görünüm</span></div>
+        </div>
+        <div class="mini-look-card" onclick="location.href='look-detail.html?look=clean-girl'" style="cursor: pointer;">
+            <div class="look-dot" style="background: linear-gradient(135deg,#fdf5f0,#e8d8d0)"></div>
+            <div class="look-info"><strong>Clean Girl</strong><span>Sade ve taranmış</span></div>
+        </div>
+        <div class="mini-look-card" onclick="location.href='look-detail.html?look=siren-eyes'" style="cursor: pointer;">
+            <div class="look-dot" style="background: linear-gradient(135deg,#1a1a1a,#4a2e35)"></div>
+            <div class="look-info"><strong>Siren Eyes</strong><span>Keskin ve çekik</span></div>
+        </div>
+        <div class="mini-look-card" onclick="location.href='look-detail.html?look=vampy-chic'" style="cursor: pointer;">
+            <div class="look-dot" style="background: linear-gradient(135deg,#4a0e1c,#2a0810)"></div>
+            <div class="look-info"><strong>Vampy Chic</strong><span>Koyu bordo detaylar</span></div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+<!-- LOOKS -->
+<section id="looks">
+  <div class="section-header">
+    <p class="section-eyebrow">✦ İlham Al</p>
+    <h2 class="section-title">Popüler Makeup Looklar</h2>
+  </div>
+  <div class="looks-grid">
+
+    <div class="look-card" onclick="location.href='look-detail.html?look=soft-glam'" style="cursor: pointer;">
+      <div class="look-palette" style="background-image: url('img/looks/soft-glam/1.jpg'), linear-gradient(160deg,#f9e8e0,#e8b4a0,#c9736a)">
+        <span class="look-badge">En Popüler</span>
+      </div>
+      <div class="look-body">
+        <h3>Soft Glam</h3>
+        <p>Işıltılı ten, hafif kontur ve nude-pembe dudak. Her ortama uygun şık look.</p>
+        <div class="look-products">
+          <span class="product-tag">Foundation</span>
+          <span class="product-tag">Highlighter</span>
+          <span class="product-tag">Blush</span>
+          <span class="product-tag">Nude Ruj</span>
+          <span class="product-tag">Maskara</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="look-card" onclick="location.href='look-detail.html?look=bronzed-look'" style="cursor: pointer;">
+      <div class="look-palette" style="background-image: url('img/looks/bronzed-look/1.jpg'), linear-gradient(160deg,#f0d9b5,#c8a97e,#8b6914)">
+        <span class="look-badge">Yaz Trendi</span>
+      </div>
+      <div class="look-body">
+        <h3>Bronzed Look</h3>
+        <p>Sıcak bronz tonlar, güneş allığı ve saten cilt. Tatil enerjisi her gün.</p>
+        <div class="look-products">
+          <span class="product-tag">Bronzer</span>
+          <span class="product-tag">Peachy Blush</span>
+          <span class="product-tag">Gloss</span>
+          <span class="product-tag">Bronz Göz</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="look-card" onclick="location.href='look-detail.html?look=smoky-eye'" style="cursor: pointer;">
+      <div class="look-palette" style="background-image: url('img/looks/smoky-eye/1.jpg'), linear-gradient(160deg,#4a2e35,#7a3d4a,#2a1520)">
+        <span class="look-badge">Gece</span>
+      </div>
+      <div class="look-body">
+        <h3>Smoky Eye</h3>
+        <p>Koyu, dumanlı göz ve mat kırmızı dudak. Güçlü ve etkileyici bir gece görünümü.</p>
+        <div class="look-products">
+          <span class="product-tag">Siyah Far</span>
+          <span class="product-tag">Smudge Liner</span>
+          <span class="product-tag">Kırmızı Ruj</span>
+          <span class="product-tag">Kirpik</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="look-card" onclick="location.href='look-detail.html?look=no-makeup'" style="cursor: pointer;">
+      <div class="look-palette" style="background-image: url('img/looks/no-makeup/1.jpg'), linear-gradient(160deg,#fdf5f0,#f2e8e4,#e8d8d0)">
+        <span class="look-badge">Minimalist</span>
+      </div>
+      <div class="look-body">
+        <h3>No Makeup Makeup</h3>
+        <p>Cildin en güzel hali. Nemlendirici bazlı, neredeyse görünmez ama mükemmel.</p>
+        <div class="look-products">
+          <span class="product-tag">Tinted Moisturizer</span>
+          <span class="product-tag">Concealer</span>
+          <span class="product-tag">Brow Gel</span>
+          <span class="product-tag">Gloss</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="look-card" onclick="location.href='look-detail.html?look=dolly-pink'" style="cursor: pointer;">
+      <div class="look-palette" style="background-image: url('img/looks/dolly-pink/1.jpg'), linear-gradient(160deg,#d4a0b0,#e8b4c8,#c97090)">
+        <span class="look-badge">Sevimli</span>
+      </div>
+      <div class="look-body">
+        <h3>Dolly Pink</h3>
+        <p>Pembe allık, bebek moru far ve parlak dudak. Y2K estetiğinden ilham alan tatlı look.</p>
+        <div class="look-products">
+          <span class="product-tag">Pink Blush</span>
+          <span class="product-tag">Lilac Far</span>
+          <span class="product-tag">Pembe Ruj</span>
+          <span class="product-tag">Liner</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="look-card" onclick="location.href='look-detail.html?look=glass-skin'" style="cursor: pointer;">
+      <div class="look-palette" style="background-image: url('img/looks/glass-skin/1.jpg'), linear-gradient(160deg,#ffffff,#f0f8ff,#e6e6fa)">
+        <span class="look-badge">K-Beauty</span>
+      </div>
+      <div class="look-body">
+        <h3>Glass Skin</h3>
+        <p>Cam gibi pürüzsüz, aşırı parlak ve neme doymuş cilt görünümü.</p>
+        <div class="look-products">
+          <span class="product-tag">Dewy Primer</span>
+          <span class="product-tag">Liquid Highlight</span>
+          <span class="product-tag">Clear Gloss</span>
+          <span class="product-tag">Hydrating Mist</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="look-card" onclick="location.href='look-detail.html?look=90s-grunge'" style="cursor: pointer;">
+      <div class="look-palette" style="background-image: url('img/looks/90s-grunge/1.jpg'), linear-gradient(160deg,#2b2b2b,#4f3d40,#1c1819)">
+        <span class="look-badge">Retro</span>
+      </div>
+      <div class="look-body">
+        <h3>90s Grunge</h3>
+        <p>Dağınık siyah kalem, mat kahve dudaklar ve hafif solgun mat cilt.</p>
+        <div class="look-products">
+          <span class="product-tag">Matte Foundation</span>
+          <span class="product-tag">Black Smudge</span>
+          <span class="product-tag">Brown Lip</span>
+          <span class="product-tag">Matte Powder</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="look-card" onclick="location.href='look-detail.html?look=clean-girl'" style="cursor: pointer;">
+      <div class="look-palette" style="background-image: url('img/looks/clean-girl/1.jpg'), linear-gradient(160deg,#fdf5f0,#e8d8d0,#d8c8c0)">
+        <span class="look-badge">Trend</span>
+      </div>
+      <div class="look-body">
+        <h3>Clean Girl</h3>
+        <p>Yokmuş gibi makyajın en mükemmel hali. Taranmış kaşlar ve ıslak dudaklar.</p>
+        <div class="look-products">
+          <span class="product-tag">Brow Gel</span>
+          <span class="product-tag">Tinted Base</span>
+          <span class="product-tag">Clear Gloss</span>
+          <span class="product-tag">Liquid Blush</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="look-card" onclick="location.href='look-detail.html?look=siren-eyes'" style="cursor: pointer;">
+      <div class="look-palette" style="background-image: url('img/looks/siren-eyes/1.jpg'), linear-gradient(160deg,#1a1a1a,#3a1e25,#100a0d)">
+        <span class="look-badge">Çarpıcı</span>
+      </div>
+      <div class="look-body">
+        <h3>Siren Eyes</h3>
+        <p>Gözleri çekik ve kalkık gösteren, ince uçlu keskin eyeliner odaklı gizemli bakışlar.</p>
+        <div class="look-products">
+          <span class="product-tag">Eyeliner</span>
+          <span class="product-tag">Koyu Far</span>
+          <span class="product-tag">Kapatıcı</span>
+          <span class="product-tag">Nude Ruj</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="look-card" onclick="location.href='look-detail.html?look=vampy-chic'" style="cursor: pointer;">
+      <div class="look-palette" style="background-image: url('img/looks/vampy-chic/1.jpg'), linear-gradient(160deg,#4a0e1c,#2a0810,#1a050a)">
+        <span class="look-badge">Cesur</span>
+      </div>
+      <div class="look-body">
+        <h3>Vampy Chic</h3>
+        <p>Solgun, pürüzsüz bir ten ve gecenin yıldızı olacak çok koyu bordo/vişne rengi dudaklar.</p>
+        <div class="look-products">
+          <span class="product-tag">Mat Fondöten</span>
+          <span class="product-tag">Bordo Ruj</span>
+          <span class="product-tag">Dudak Kalemi</span>
+          <span class="product-tag">Maskara</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- TIPS -->
+<section id="tips">
+  <div class="section-header">
+    <p class="section-eyebrow">✦ Pro İpuçları</p>
+    <h2 class="section-title">Makyaj Sırları</h2>
+  </div>
+  <div class="tips-flex">
+    <div class="tip-card">
+      <div class="tip-icon">🧴</div>
+      <h4>Nemlendirici Baz</h4>
+      <p>Her makyajdan önce nemlendirici kullanmak fondötenin daha pürüzsüz oturmasını sağlar.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">💡</div>
+      <h4>Karıştırma Tekniği</h4>
+      <p>Allık ve konturu dairesel hareketlerle değil, yukarı doğru blendleyerek uygula.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">✨</div>
+      <h4>Highlighter Sırrı</h4>
+      <p>En güçlü ışık yansıması için göz altı ve kaş kemeri bölgesine parmakla uygula.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">💋</div>
+      <h4>Uzun Süren Ruj</h4>
+      <p>Rujunu önce dudak kalemiyle doldur, ince bir katman ruj sür, pudra bastır, tekrarla.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🪄</div>
+      <h4>Göz Büyültme</h4>
+      <p>Alt göz kapağının iç köşesine açık renk far veya beyaz kalem uygula — anında büyük göz etkisi.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🧼</div>
+      <h4>Kaş Sabitleme</h4>
+      <p>Kaş sabitleyicini uygulamadan önce kaşlarını aşağı doğru tarayıp sonra yukarı çekersen çok daha kalıcı olur.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">👁️</div>
+      <h4>Doğal Kirpikler</h4>
+      <p>Maskarayı zikzak hareketlerle kökten uca uygula, bu kirpiklerin birbirine yapışmasını önler.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">👄</div>
+      <h4>Dudak Dolgunlaştırma</h4>
+      <p>Dudak kalemini sadece dudak kavisinin (Cupid's bow) üzerinden hafif taşırarak sürersen daha doğal bir dolgunluk sağlarsın.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<footer>
+  Tüm hakları saklıdır © 2025 <span>GlowUp</span> — Kişisel makyaj asistanın
+</footer>
+
+
+</body>
+</html>
